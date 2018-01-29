@@ -1,0 +1,1 @@
+[Original Rune Information from PerBlue ](https://docs.google.com/document/d/1OGa0KIomr7zJrSYLUjWTApD97fWVMAw-F1D0pSghJhQ/pub)
