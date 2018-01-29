@@ -13,3 +13,5 @@ _**[Tenacity and Longer Disable](https://github.com/RentDue1/Crimson-Dragoons/wi
 _**[Dodge and Accuracy](https://github.com/RentDue1/Crimson-Dragoons/wiki/Dodge-and-Accuracy)**_
 
 _**[Life Steal & Magic Vamp](https://github.com/RentDue1/Crimson-Dragoons/wiki/Life-Steal-&-Magic-Vamp)**_
+
+_**[Stats that affect Damage Taken and Dealt](https://github.com/RentDue1/Crimson-Dragoons/wiki/Stats-that-affect-Damage-Taken-and-Dealt)**_
