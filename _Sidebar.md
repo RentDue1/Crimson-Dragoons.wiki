@@ -1,5 +1,5 @@
 * [Stats Explained](https://github.com/RentDue1/Crimson-Dragoons/wiki/test)
 
-* Runes
+* [Rune Information](https://github.com/RentDue1/Crimson-Dragoons/wiki/Runes)
 
 * Hero Guides
