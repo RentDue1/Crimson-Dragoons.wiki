@@ -1,5 +1,5 @@
 Welcome to the Crimson Dragoon's Memorial DragonSoul Wiki
 
-(https://www.dropbox.com/preview/maxresdefault.jpg)
+<img>https://www.dropbox.com/preview/maxresdefault.jpg</img>
 
 
