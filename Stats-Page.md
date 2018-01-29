@@ -9,3 +9,5 @@ _**[Improve Healing and Larger Shields](https://github.com/RentDue1/Crimson-Drag
 _**[Energy Stats](https://github.com/RentDue1/Crimson-Dragoons/wiki/Energy-Stats)**_
 
 _**[Tenacity and Longer Disable](https://github.com/RentDue1/Crimson-Dragoons/wiki/Tenacity-and-Longer-Disable)**_
+
+_**[Dodge and Accuracy](https://github.com/RentDue1/Crimson-Dragoons/wiki/Dodge-and-Accuracy)**_
