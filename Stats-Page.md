@@ -7,3 +7,5 @@ _**[How Heroes Move and Attack](https://github.com/RentDue1/Crimson-Dragoons/wik
 _**[Improve Healing and Larger Shields](https://github.com/RentDue1/Crimson-Dragoons/wiki/Improve-Healing-and-Larger-Shields)**_
 
 _**[Energy Stats](https://github.com/RentDue1/Crimson-Dragoons/wiki/Energy-Stats)**_
+
+_**[Tenacity and Longer Disable](https://github.com/RentDue1/Crimson-Dragoons/wiki/Tenacity-and-Longer-Disable)**_
