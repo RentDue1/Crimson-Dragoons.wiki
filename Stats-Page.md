@@ -15,3 +15,5 @@ _**[Dodge and Accuracy](https://github.com/RentDue1/Crimson-Dragoons/wiki/Dodge-
 _**[Life Steal & Magic Vamp](https://github.com/RentDue1/Crimson-Dragoons/wiki/Life-Steal-&-Magic-Vamp)**_
 
 _**[Stats that affect Damage Taken and Dealt](https://github.com/RentDue1/Crimson-Dragoons/wiki/Stats-that-affect-Damage-Taken-and-Dealt)**_
+
+_**[Basic Damage and Skill Power](https://github.com/RentDue1/Crimson-Dragoons/wiki/Basic-Damage-and-Skill-Power)**_
