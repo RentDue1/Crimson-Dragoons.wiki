@@ -5,3 +5,5 @@ _**[Critical Strikes](https://github.com/RentDue1/Crimson-Dragoons/wiki/Critical
 _**[How Heroes Move and Attack](https://github.com/RentDue1/Crimson-Dragoons/wiki/How-Heroes-Move-and-Attack)**_
 
 _**[Improve Healing and Larger Shields](https://github.com/RentDue1/Crimson-Dragoons/wiki/Improve-Healing-and-Larger-Shields)**_
+
+_**[Energy Stats](https://github.com/RentDue1/Crimson-Dragoons/wiki/Energy-Stats)**_
