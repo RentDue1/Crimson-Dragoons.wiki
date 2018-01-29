@@ -19,3 +19,4 @@ _**[Stats that affect Damage Taken and Dealt](https://github.com/RentDue1/Crimso
 _**[Basic Damage and Skill Power](https://github.com/RentDue1/Crimson-Dragoons/wiki/Basic-Damage-and-Skill-Power)**_
 
 _**[Heroes and Improve Healing with Cyan +1](https://github.com/RentDue1/Crimson-Dragoons/wiki/Heroes-and-Improve-Healing-with-Cyan--1)**_
+
