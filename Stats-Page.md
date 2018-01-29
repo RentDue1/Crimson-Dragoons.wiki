@@ -20,3 +20,4 @@ _**[Basic Damage and Skill Power](https://github.com/RentDue1/Crimson-Dragoons/w
 
 _**[Heroes and Improve Healing with Cyan +1](https://github.com/RentDue1/Crimson-Dragoons/wiki/Heroes-and-Improve-Healing-with-Cyan--1)**_
 
+_**[Heroes and Conservation with Cyan +1](https://github.com/RentDue1/Crimson-Dragoons/wiki/Heroes-and-Conservation-CYAN-1)**_
