@@ -11,3 +11,5 @@ _**[Energy Stats](https://github.com/RentDue1/Crimson-Dragoons/wiki/Energy-Stats
 _**[Tenacity and Longer Disable](https://github.com/RentDue1/Crimson-Dragoons/wiki/Tenacity-and-Longer-Disable)**_
 
 _**[Dodge and Accuracy](https://github.com/RentDue1/Crimson-Dragoons/wiki/Dodge-and-Accuracy)**_
+
+_**[Life Steal & Magic Vamp](https://github.com/RentDue1/Crimson-Dragoons/wiki/Life-Steal-&-Magic-Vamp)**_
