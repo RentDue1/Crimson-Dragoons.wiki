@@ -1,8 +1,4 @@
-_**Expertise**_
-
-Expertise is a stat that increases the skills' level of all skills, 1 point in expertise is +1 level on all skills.
-Remember that when you level up a skill everything has a colour in skill's description will increase, so both orange, green and blue numbers will increase.
-So expertise is good on all heroes? Expertise is never an useless stat, anyways damage dealers usually don't gain a real benefit from expertise: if the skill we want to boost has orange/green numbers the best thing is to work on basic damage or skill power, if the skill has a blue number the best thing might be to work on accuracy, armor/magic penetration, critical damage or damage sub type.
+_**[Expertise](https://github.com/RentDue1/Crimson-Dragoons/wiki/Expertise)**_
 
 _**Critical Strikes**_
 
